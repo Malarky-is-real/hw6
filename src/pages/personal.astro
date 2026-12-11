@@ -1,0 +1,207 @@
+---
+import Footer from '../layouts/footLayout.astro';
+import PAGEHEADER from '../layouts/navLayout.astro';
+import HEAD from '../layouts/headLayout.astro';
+---
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<HEAD/>
+		<script src="/scripts/customElem.js" defer></script>
+
+	</head>
+	<body>
+
+		<PAGEHEADER/>
+		<main>
+
+			<header class="mainHeader">
+				<br>
+				<h2>
+					Personal Stuff
+				</h2>
+				<br>
+				<hr>
+			</header>
+			
+			<section class="showOffs">
+
+				<figure class="individualFigure">
+					<iframe 
+					title="Favorite Movie Scene"
+					src="https://www.youtube.com/embed/pF6PzjYsjCI?si=QTx6hEPbqlqqbFam"
+					allow="autoplay"	
+					width=100 height=100
+					>
+
+					</iframe>
+					<figcaption>
+						<blockquote cite="https://www.imdb.com/title/tt0234215/characters/nm0915989/?item=qt0283118&ref_=ext_shr_lnk">
+							<p>
+								<q>We're not here because we're free. We're here because 
+								we're not free.</q>
+								<br>
+								- Agent Smith Matrix
+							</p>
+						</blockquote>
+					</figcaption>
+				</figure>
+
+			</section>
+		<hr>
+
+		<section class="showOffs">
+			<h2>
+				Trading Cards
+			</h2>
+			<div class="cardShowOffs">
+
+				<section class="dreamCard">
+					<div class="individualFigure">
+						<h3> Dream Card </h3>
+
+						<figure class="cardBox">
+							<picture>
+								<source srcset="/images/turuieCardBig.webp" type="image/webp">
+								<img 
+									src="/images/turuieCardBig.png" 
+									alt="Image of placeHolder dream card1"
+
+								>
+							
+							</picture>
+							<figcaption> Card Name: Turuiemon <br> Collection: Card Game Alpha Da-570</figcaption>
+						</figure>
+					</div>
+				</section>
+				
+				<section class="sideCards">
+					<h3>
+						<i> Digimon Card Game </i>
+					</h3>
+
+					<h4>
+						Favorite Cards
+					</h4>
+					<div class="individualFigure">
+						<figure>
+							<picture>
+								<source srcset="/images/mephisoCardBig.webp" type="image/webp">
+								<img src="/images/mephisoCardBig.png" alt="Image of placeHolder dream card1">
+									
+							</picture>
+							<figcaption> Card Name: Mephistomon <br> Collection: Digimon Card Game EX2-042 (DCG) </figcaption>
+						</figure>
+					</div>
+
+					<div class="individualFigure">
+
+						<figure>
+							
+							<picture>
+									
+								<source srcset="/images/gargoCardBig.webp" type="image/webp">
+								<img src="/images/gargoCardBig.png" alt="Image of placeHolder dream card1">
+
+							</picture>
+							<figcaption> Card Name: Gargomon <br> Collection: Digimon Card Game ST17-05 (DCG) </figcaption>
+						</figure>
+					</div>
+					
+					<div class="individualFigure">
+	
+						<figure>
+							<picture>
+								<source srcset="/images/chiropCardBig.webp" type="image/webp">
+								<img src="/images/chiropCardBig.png" alt="Image of placeHolder dream card1">
+								
+							</picture>
+							<figcaption> Card Name: Chriopmon <br> Collection: Digimon Card Game ST23-12 (DCG) </figcaption>
+						</figure>
+					</div>
+
+				</section>
+			</div>
+		
+		
+		
+		</section>
+			
+		<hr>
+		
+
+		
+
+		<noscript>
+			<p> 
+				Javascript is turned off. To view the English and Japanese 
+				descriptions of Terriermon, Turuiemon, Cherubimon (Vice), and 
+				Gargomon, please enable Javascript or visit Wikimon.
+			</p>
+		</noscript>
+		<div class="jsOff">
+			<section class="showOffs" id ="digiContainer">
+				<h2>
+					My Favorite Digimon and their Descriptions
+				</h2>
+				<p>
+					Read the English or Japanese descriptions of my favorite 
+					Digimon to learn more about why digimon is better!
+				</p>
+				<digimon-showcase></digimon-showcase>
+				<button type="button" id="langSwitcher">US -&gt;  JPN</button>
+
+			</section>
+		</div>
+		<hr>
+
+		<section class="showOffs">
+			<h2> Favorite Moments </h2>
+
+			
+			<div>
+				<div class="individualFigure">
+					<figure>
+						<picture>
+							<source srcset="/images/kerpyRises.webp" type="image/webp">
+							<img src="/images/kerpyRises.png" alt="Image of Kerpymon rising from a Lake">
+						
+						</picture>
+						<figcaption> Kerpymon Rises from a Lake <br> Digimon Movie 02 </figcaption>
+					</figure>
+				</div>
+				<div class="individualFigure">
+					<figure>
+						<picture>
+							<source srcset="/images/matrixBurly.webp" type="image/webp">
+							<img src="/images/matrixBurly.png" alt="Image of placeHolder scene 1">
+						
+						</picture>
+						<figcaption> The burly brawl from the matrix <br> Matrix Reloaded </figcaption>
+					</figure>
+				</div>
+				<div class="individualFigure">
+					<figure>
+						<picture>
+							<source srcset="/images/gohanWins.webp" type="image/webp">
+							<img src="/images/gohanWins.png" alt="Image of placeHolder scene 1">
+						
+						</picture>
+						<figcaption> Gohan Beats Cell <br> Dragon Ball Z </figcaption>
+					</figure>
+				</div>
+			</div>
+		
+		</section>
+
+		</main>
+
+		<Footer/>
+
+	</body>
+
+</html>

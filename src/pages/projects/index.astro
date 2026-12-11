@@ -1,0 +1,45 @@
+---
+import Footer from '../../layouts/footLayout.astro';
+import PAGEHEADER from '../../layouts/navLayout.astro';
+import HEAD from '../../layouts/headLayout.astro';
+import {getCollection} from 'astro:content';
+
+const projects = await getCollection('projects');
+---
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+		<HEAD/>
+	</head>
+  <body>
+    <PAGEHEADER />
+    <main>
+      <header class="mainHeader">
+        <br>
+        <h2>Projects</h2>
+        <br>
+        <hr>
+      </header>
+
+      <section class="showOffs">
+        <div class="figures">
+          {projects.map((project) => (
+            <article class="individualFigure">
+              <h3>
+                <a href={`/projects/${project.id}`}>{project.data.title}</a>
+              </h3>
+          <picture>
+              <source srcset={project.data.image} type="image/png">
+						  <img src={project.data.image} alt=" Banner Image of Projects">
+					</picture>
+
+              <p>{project.data.summary}</p>
+              <a href={`/projects/${project.id}`}>Read Details →</a>
+            </article>
+          ))}
+        </div>
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

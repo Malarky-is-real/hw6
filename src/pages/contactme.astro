@@ -1,0 +1,109 @@
+---
+import Footer from '../layouts/footLayout.astro';
+import PAGEHEADER from '../layouts/navLayout.astro';
+import HEAD from '../layouts/headLayout.astro';
+---
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<HEAD/>
+	</head>
+	<body>
+
+		<PAGEHEADER/>
+
+		<main>
+			<header class="mainHeader">
+				<br>
+                <h2>
+					Contact Me
+				</h2>
+				<br>
+				<hr>
+			</header>
+
+			<section class="firstSection">
+				<dialog>
+					<h2>
+						Form Subitted
+					</h2>
+
+					<p> 
+						Your contact request has been submitted, 
+						expect a response in <em> 5 </em> business days.
+						
+
+					</p>
+				</dialog>
+				<noscript>
+					<p>
+						No Javascript enabled... 
+						Here's my Email!
+					</p>
+					<strong> anthonylestrella06@gmail.com</strong>
+				</noscript>
+				<form class="contactForm" method="post" action="https://httpbin.org/post" id="contactForm" >
+					<fieldset>
+						<legend>
+							Contact Form
+						</legend>
+						<div class="formRow">
+							<label for="Name" > Name (required) </label>
+							<input type="text" id="Name" name="Name"  aria-describedby="formStatus" autocomplete="name"  minlength="1" maxlength="100" required  placeholder="Enter your name! 1-100 characters. ">
+						</div>
+						<br> 
+						<div class="formRow">
+							<label for="Email"> Email (required) </label>
+							<input type="email" id="Email" maxlength="254" minlength="3" name="Email" aria-describedby="formStatus" placeholder="abc@hostname.com" required autocomplete="email">
+						</div>
+						<br> 
+
+
+						<div class="formRow">
+							<label for="Comments"> Comments (required)  </label>
+							<textarea id="Comments" name="Comments" aria-describedby="formStatus" minlength="10" maxlength="1000" required placeholder="Leave between a 10 - 1000 character comment!"></textarea>						
+						</div>
+
+						<div class="jsOff">
+							<span id="charCount"  class="notNear" role="status" aria-live="polite">Character Count: 1000 </span>
+						</div>
+
+						
+						<div>
+							<label for="possible_bot"></label>
+							<input type="hidden" id="possible_bot" name="possible_bot" value="true">
+						</div>
+						
+						<div>
+							<label for="form-errors"></label>
+							<input type="hidden" id="form-errors" name="form-errors" value="true">
+						</div>
+					
+					
+						<div class="jsOff">
+							<br>
+							<span id="formStatus" class="jsDependant" role="status" aria-live="polite">The status of your form will appear here!</span>
+						</div>
+						<br>
+
+						<div class="formRow">
+							<button id="submitButton" type="submit"> Submit </button>
+						</div>
+
+					</fieldset>
+				</form>
+			</section>
+
+			<hr>
+		</main>
+		<script src="/scripts/form.js" defer></script>
+		<Footer/>
+
+
+	</body>
+
+</html>

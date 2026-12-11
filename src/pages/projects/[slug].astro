@@ -1,0 +1,61 @@
+---
+import { getCollection, render } from 'astro:content';
+import Footer from '../../layouts/footLayout.astro';
+import PAGEHEADER from '../../layouts/navLayout.astro';
+import HEAD from '../../layouts/headLayout.astro';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((project) => ({
+    params: { slug: project.id },
+    props: { project },
+  }));
+}
+
+const { project } = Astro.props;
+const { Content } = await render(project);
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  	<head>
+		<HEAD/>
+	</head>
+  <body>
+    <PAGEHEADER />
+    <main>
+      <header class="mainHeader">
+        <br>
+        <h2>{project.data.title}</h2>
+        <br>
+        <hr>
+      </header>
+
+      <section class="firstSection">
+        <p><a href="/projects">← Back to Projects</a></p>
+
+        {project.data.image && (
+          <figure class="singleFigure">
+            <img src={project.data.image} alt={project.data.title} />
+          </figure>
+        )}
+
+        <p><strong>Summary:</strong> {project.data.summary}</p>
+
+        {project.data.progress !== undefined && (
+          <div>
+            <progress value={project.data.progress / 100}></progress>
+            <p>Progress Done: {project.data.progress}&percnt;</p>
+          </div>
+        )}
+      </section>
+
+      <hr>
+
+      <article class="showOffs">
+        <Content />
+      </article>
+    </main>
+    <Footer />
+  </body>
+</html>

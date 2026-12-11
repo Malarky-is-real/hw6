@@ -1,0 +1,54 @@
+    ---
+    const pathname = Astro.url.pathname;
+
+    // Normalize trailing slashes so "/about/" and "/about" both match
+    const currPath = pathname.replace(/\/$/, "") || "/";
+    ---
+
+
+    <header class="bodyHeader">
+                
+        <div class="titleImage">
+
+            <h1>Anthony Estrella</h1>
+            <picture class="headerIcon" >
+                        <source srcset="/images/iconBigger.webp" type="image/webp">
+                        <img 
+                            src="/images/iconBigger.png" 
+                            alt="Image of placeHolder social icon"
+                            width="50"
+                            height="50"
+                        >	
+            </picture>
+        
+        </div>
+
+        <nav>
+            <ul>
+                <li> 
+                    <a href="/" class:list={[{ active: currPath === "/" }]}> Homepage </a> 
+                </li>
+                <li> 
+                    <a href="/aboutme" class:list={[{ active: currPath === "/aboutme" }]}> About</a> 
+                </li>
+                <li> 
+                    <a href="/professionalexperience" class:list={[{ active: currPath === "/professionalexperience" }]}> Portfolio </a> 
+                </li>
+                <li> 
+                    <a href="/personal" class:list={[{ active: currPath === "/personal" }]} > Personal </a> 
+                </li>
+                <li> 
+                    <a href="/contactme" class:list={[{ active: currPath === "/contactme" }]}> Contact Me  </a>
+                </li>
+                <li>
+                    <a href="/projects/" class:list={[{ active: currPath === "/projects" }]}> Projects </a>
+                </li>
+                
+                <li class="jsOff"> 
+                    <button id="modeButton" class="navItem"> Dark Mode </button>
+                </li>
+
+            </ul>
+        </nav>
+
+    </header>

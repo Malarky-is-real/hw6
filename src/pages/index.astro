@@ -1,0 +1,152 @@
+---
+import Footer from '../layouts/footLayout.astro';
+import PAGEHEADER from '../layouts/navLayout.astro';
+import HEAD from '../layouts/headLayout.astro';
+---
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<HEAD/>
+	</head>
+	<body>
+
+		<PAGEHEADER/>
+		<main>
+			<header class="mainHeader">
+				<br>
+
+				<h2>
+					Homepage
+					
+				</h2>
+				<br>
+				<hr>
+			</header>
+
+			<section class="firstSection">
+				<h2>
+					Website Purpose
+				</h2>
+				<div class="firstSectionInfo">
+					<picture>
+						<source srcset="/images/mainAnthony.webp" type="image/webp">
+						<img src="/images/mainAnthony.png" alt="Professional Image of Anthony Estrella">
+					</picture>
+
+					<p>
+						This website acts as a way to show off who I am, what i'm 
+						interested in, and what I have been involved in. The hope is 
+						that anyone reading this gets a better understanding of 
+						me! 
+					</p>
+				</div>
+
+			</section>
+			<hr>
+
+			<section class="showOffs">
+				<h2>Recent Projects </h2>
+					<div class="figures">
+						<div class="individualFigure">
+							<figure>
+								<picture>
+									<source srcset="/images/project1.webp" type="image/webp">
+									<img 
+										src="/images/project1.png" 
+										alt="Image of placeHolder project 1"
+									>
+								
+								</picture>
+								<figcaption> Project 1: YouTube Downloader </figcaption>
+							</figure>
+							<progress value=".8"> </progress>
+							<p> Progress Done: 80&percnt;</p>
+
+						</div>
+
+						<div class="individualFigure">
+							<figure>
+								<picture>
+									
+									<source srcset="/images/project2.webp" type="image/webp">
+									<img src="/images/project2.png" alt="Image of placeHolder project 2">
+
+								</picture>
+								<figcaption> Project 2: Desktop Pet </figcaption>
+							</figure>
+							<progress value=".2"> </progress>
+							<p> Progress Done: 20&percnt; </p>
+
+						</div>
+
+					</div>
+						
+	
+
+
+						<section>
+							<h3> Projects Summary </h3>
+
+							<p>
+								My projects focus on <span class="snappingWord"> integrating fun visuals with automation. </span> The downloader has a 
+								mini pet that appears in the blue box and responds to the users actions. The desktop 
+								pet is meant to act as an avatar for background automations.
+							</p>
+						</section> 
+			</section>
+			<hr>
+
+
+			<section class="showOffs">
+				<h2> Recent Experiences </h2>
+				<div class="figures">
+					<div class="individualFigure">
+						<figure>
+							<picture>
+									
+								<source srcset="/images/experienceMain.webp" type="image/webp">
+								<img src="/images/experienceMain.png" alt="Image of Experience 1">
+							
+							</picture>
+							<figcaption> Experience 1: Building Assisting  </figcaption>
+						</figure>
+					</div>
+
+					<div class="individualFigure">
+
+						<figure>
+							<picture>
+									
+								<source srcset="/images/experience2.webp" type="image/webp">
+								<img src="/images/experience2.png" alt="Image of Experience 2">
+							
+							</picture>
+							<figcaption> Experience 2: Surplusing </figcaption>
+						</figure>
+					</div>
+
+					
+
+				</div>
+				
+				<section>
+					<h3> Experience Summary </h3>
+
+					<p>
+						My experience mainly focuses around me helping out day by
+						day in the CSE building EBU3B. I go from doing work in the
+						data center to helping people enter locked rooms. 
+					</p>
+				</section> 
+
+			</section>
+			
+
+		</main>
+		<Footer/>
+	</body>
+
+</html>

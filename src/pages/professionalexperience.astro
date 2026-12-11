@@ -1,0 +1,154 @@
+---
+import Footer from '../layouts/footLayout.astro';
+import PAGEHEADER from '../layouts/navLayout.astro';
+import HEAD from '../layouts/headLayout.astro';
+---
+
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<HEAD/>
+	</head>
+	<body>
+
+		<PAGEHEADER/>
+		<main>
+			<header class="mainHeader">
+                <br>
+                <h2>
+					Professional Experience
+				</h2>
+                <br>
+				<hr>
+			</header>
+
+            <section class="firstSection">
+                <h3>
+                    Professional Summary
+                </h3>
+                <div class="firstSectionInfo">
+					<picture>
+						<source srcset="/images/anthonyProfessional.webp" type="image/webp">
+						<img src="/images/anthonyProfessional.png" alt=" Banner Image of Projects">
+					</picture>
+                    <p>
+                        As of writing this, I am a 3rd year student at UCSD majoring in 
+                        Computer Engineering. My experience mainly consits of Server installation, 
+                        hardware teardown/reassemnly, among other skills. 
+                    </p>
+                </div>
+
+
+            </section>
+            <hr>
+            <section class="showOffs">
+
+                <h2>
+                    Most Recent Experience
+                </h2>
+                <div class="singleFigure">
+                    <figure >
+                        <picture>
+                            <source srcset="/images/experienceMain.webp" type="image/webp">
+                            <img src="/images/experienceMain.png" alt="Image for recent experience">
+                        
+                        </picture>
+                        <figcaption>  
+
+                            Component Recovery
+                            <br> 
+
+                            10/16/2026
+                            <br>
+
+                            UCSD CSE Building
+
+                        </figcaption>
+                    </figure>
+                </div>
+                <article>
+                    <h3>
+                       Documented: 10/16/2026
+                    </h3>
+                    <section>
+                        <h3>
+                            Short Summary
+                        </h3>
+                        <p>
+                            In an attempt to quickly resolve future component issues 
+                            with students. My boss tasked me with retriving old M.2 drives.
+                            I managed to collect 3 as well as an extra ram stick. I had to 
+                            call it quits for class but more can be retrived next week. 
+                        </p>
+                    </section>
+                    <hr class="sectionBreaker">
+                    <section class="listSection">
+                        <h3>
+                          Results
+                        </h3>
+                        <div class="listsGroup">
+                            <section class="individualListSection">
+                                <h4>
+                                    Skills Tested
+                                </h4>    
+                                <ul>
+                                    <li>
+                                        <b> 
+                                            Patience
+                                        </b>
+                                    </li>
+                                    
+                                    <li>
+                                        <b> 
+                                            Risk Assessment
+                                        </b>
+                                    </li>
+                                    
+                                    <li>
+                                        <b> 
+                                            Screw Type Judgement
+                                        </b>
+                                    </li>
+                                </ul>
+                            </section>
+                            <section class="individualListSection">
+                                <h4>
+                                    Skills Learned
+                                </h4>    
+                                <ul>
+                                    
+                                    <li>
+                                        <b> 
+                                            Stripped Screw Removal
+                                        </b>
+                                    </li>
+                                    
+                                    <li>
+                                        <b> 
+                                            PC Component Removal
+                                        </b>
+                                    </li>
+                                    
+                                    <li>
+                                        <b> 
+                                            Hardware Recognition
+                                        </b>
+                                    </li>
+                                </ul>
+                            </section>
+                        </div>
+                    </section>
+
+                </article>
+            </section>
+            <hr>
+
+              
+
+			
+		</main>
+        <Footer/>
+	</body>
+
+</html>
